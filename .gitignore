@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+serviceAccountKey.json
+firebase-credentials.json
+
+# ChromaDB
+database/chroma_db/
+database/chroma_db_global/
+
+# Cache and temporary files
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+# Raw datasets
+data/raw/
+
+# Large generated datasets
+data/processed/careeriq_global_nlp_dataset.csv
+data/processed/careeriq_master.csv
+data/processed/careeriq_nlp_dataset.csv
+data/processed/job_clustering_results.csv
+data/processed/global_nlp_extracted_skills.csv
+data/processed/nlp_extracted_skills.csv
+
+# Test exports
+test_careeriq_export.xlsx
+test_careeriq_report.pdf
+
+data/processed/careeriq_global_master.csv
+data/processed/careeriq_india.csv

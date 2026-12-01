@@ -1,0 +1,53 @@
+skill,job_count,demand_percentage
+SQL,5331,42.32
+Python,4921,39.07
+Machine Learning,3246,25.77
+AWS,2706,21.48
+Data Analysis,2262,17.96
+Artificial Intelligence,2132,16.93
+Microsoft Azure,2052,16.29
+Microsoft Excel,1990,15.8
+Statistics,1952,15.5
+ETL,1899,15.08
+Data Warehousing,1864,14.8
+Apache Spark,1773,14.08
+Tableau,1694,13.45
+Power BI,1537,12.2
+Java,1492,11.85
+Google Cloud,1360,10.8
+Snowflake,1264,10.03
+Data Visualization,1256,9.97
+Scala,1105,8.77
+Hadoop,1048,8.32
+Go,954,7.57
+Microsoft SQL Server,917,7.28
+Oracle,890,7.07
+Kafka,869,6.9
+Databricks,765,6.07
+TensorFlow,728,5.78
+Deep Learning,712,5.65
+MySQL,629,4.99
+PyTorch,603,4.79
+Airflow,563,4.47
+Kubernetes,562,4.46
+Natural Language Processing,553,4.39
+PostgreSQL,512,4.06
+Docker,498,3.95
+Git,419,3.33
+C++,382,3.03
+Large Language Models,372,2.95
+Pandas,330,2.62
+Scikit-learn,314,2.49
+Generative AI,284,2.25
+MongoDB,274,2.18
+NumPy,263,2.09
+JavaScript,238,1.89
+C#,233,1.85
+Computer Vision,226,1.79
+GitHub,218,1.73
+Keras,104,0.83
+Matplotlib,63,0.5
+Seaborn,31,0.25
+R Programming,30,0.24
+Plotly,28,0.22
+Hugging Face,15,0.12

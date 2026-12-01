@@ -1,0 +1,244 @@
+country,skill,job_count,total_jobs,demand_percentage
+Australia,SQL,142,301,47.18
+Australia,Python,120,301,39.87
+Australia,Machine Learning,70,301,23.26
+Australia,Power BI,61,301,20.27
+Australia,ETL,58,301,19.27
+Australia,AWS,55,301,18.27
+Australia,Data Analysis,53,301,17.61
+Australia,Data Warehousing,52,301,17.28
+Australia,Tableau,51,301,16.94
+Australia,Microsoft Azure,49,301,16.28
+Australia,Artificial Intelligence,45,301,14.95
+Australia,Apache Spark,41,301,13.62
+Australia,Microsoft SQL Server,37,301,12.29
+Australia,Microsoft Excel,35,301,11.63
+Australia,Go,32,301,10.63
+Australia,Java,32,301,10.63
+Australia,Statistics,31,301,10.3
+Australia,Hadoop,27,301,8.97
+Australia,Data Visualization,26,301,8.64
+Australia,Scala,26,301,8.64
+Australia,Google Cloud,24,301,7.97
+Australia,Oracle,23,301,7.64
+Australia,Snowflake,21,301,6.98
+Australia,Kubernetes,17,301,5.65
+Australia,Databricks,17,301,5.65
+Australia,Docker,14,301,4.65
+Australia,PostgreSQL,14,301,4.65
+Australia,Git,12,301,3.99
+Australia,Airflow,12,301,3.99
+Australia,TensorFlow,11,301,3.65
+Australia,Kafka,11,301,3.65
+Australia,PyTorch,10,301,3.32
+Australia,Deep Learning,9,301,2.99
+Australia,GitHub,9,301,2.99
+Australia,Computer Vision,8,301,2.66
+Australia,JavaScript,7,301,2.33
+Australia,MySQL,6,301,1.99
+Australia,Natural Language Processing,5,301,1.66
+Australia,MongoDB,5,301,1.66
+Australia,C#,5,301,1.66
+Australia,Pandas,5,301,1.66
+Australia,Scikit-learn,5,301,1.66
+Australia,Generative AI,3,301,1.0
+Australia,Keras,3,301,1.0
+Australia,Large Language Models,2,301,0.66
+Australia,Matplotlib,2,301,0.66
+Australia,R Programming,2,301,0.66
+Australia,NumPy,2,301,0.66
+Australia,C++,1,301,0.33
+Canada,SQL,316,630,50.16
+Canada,Python,305,630,48.41
+Canada,ETL,197,630,31.27
+Canada,Data Analysis,192,630,30.48
+Canada,Power BI,167,630,26.51
+Canada,Machine Learning,163,630,25.87
+Canada,Tableau,153,630,24.29
+Canada,Data Visualization,146,630,23.17
+Canada,Artificial Intelligence,137,630,21.75
+Canada,Microsoft Azure,108,630,17.14
+Canada,AWS,107,630,16.98
+Canada,Data Warehousing,101,630,16.03
+Canada,Apache Spark,84,630,13.33
+Canada,Statistics,81,630,12.86
+Canada,Microsoft Excel,72,630,11.43
+Canada,Snowflake,59,630,9.37
+Canada,Oracle,57,630,9.05
+Canada,Hadoop,55,630,8.73
+Canada,Java,53,630,8.41
+Canada,Google Cloud,53,630,8.41
+Canada,Go,51,630,8.1
+Canada,Scala,44,630,6.98
+Canada,Databricks,43,630,6.83
+Canada,Microsoft SQL Server,41,630,6.51
+Canada,Deep Learning,41,630,6.51
+Canada,TensorFlow,41,630,6.51
+Canada,PyTorch,37,630,5.87
+Canada,Natural Language Processing,37,630,5.87
+Canada,Airflow,33,630,5.24
+Canada,Kubernetes,32,630,5.08
+Canada,Docker,32,630,5.08
+Canada,Kafka,31,630,4.92
+Canada,Large Language Models,29,630,4.6
+Canada,MySQL,28,630,4.44
+Canada,PostgreSQL,24,630,3.81
+Canada,Git,24,630,3.81
+Canada,Generative AI,22,630,3.49
+Canada,Scikit-learn,21,630,3.33
+Canada,Pandas,19,630,3.02
+Canada,GitHub,14,630,2.22
+Canada,MongoDB,13,630,2.06
+Canada,Computer Vision,13,630,2.06
+Canada,C++,13,630,2.06
+Canada,NumPy,13,630,2.06
+Canada,JavaScript,11,630,1.75
+Canada,Keras,9,630,1.43
+Canada,C#,7,630,1.11
+Canada,Plotly,3,630,0.48
+Canada,Seaborn,3,630,0.48
+Canada,R Programming,1,630,0.16
+India,SQL,129,379,34.04
+India,Python,85,379,22.43
+India,Hadoop,76,379,20.05
+India,Statistics,72,379,19.0
+India,Machine Learning,67,379,17.68
+India,Java,57,379,15.04
+India,Microsoft Excel,56,379,14.78
+India,Data Analysis,48,379,12.66
+India,Oracle,38,379,10.03
+India,Apache Spark,32,379,8.44
+India,Data Warehousing,31,379,8.18
+India,Tableau,22,379,5.8
+India,JavaScript,21,379,5.54
+India,C++,21,379,5.54
+India,Scala,20,379,5.28
+India,ETL,20,379,5.28
+India,Microsoft SQL Server,20,379,5.28
+India,Go,18,379,4.75
+India,Natural Language Processing,18,379,4.75
+India,AWS,18,379,4.75
+India,MongoDB,14,379,3.69
+India,MySQL,14,379,3.69
+India,Data Visualization,12,379,3.17
+India,Artificial Intelligence,11,379,2.9
+India,PostgreSQL,8,379,2.11
+India,C#,8,379,2.11
+India,Kafka,8,379,2.11
+India,R Programming,6,379,1.58
+India,Microsoft Azure,6,379,1.58
+India,Deep Learning,6,379,1.58
+India,Git,6,379,1.58
+India,Power BI,4,379,1.06
+India,Computer Vision,4,379,1.06
+India,NumPy,3,379,0.79
+India,Scikit-learn,2,379,0.53
+India,Pandas,2,379,0.53
+India,Google Cloud,2,379,0.53
+India,TensorFlow,1,379,0.26
+India,Keras,1,379,0.26
+India,GitHub,1,379,0.26
+India,Matplotlib,1,379,0.26
+United Kingdom,SQL,332,995,33.37
+United Kingdom,Python,324,995,32.56
+United Kingdom,Power BI,179,995,17.99
+United Kingdom,Microsoft Excel,166,995,16.68
+United Kingdom,Data Analysis,160,995,16.08
+United Kingdom,Machine Learning,157,995,15.78
+United Kingdom,Microsoft Azure,143,995,14.37
+United Kingdom,ETL,124,995,12.46
+United Kingdom,AWS,109,995,10.95
+United Kingdom,Artificial Intelligence,106,995,10.65
+United Kingdom,Go,105,995,10.55
+United Kingdom,Statistics,98,995,9.85
+United Kingdom,Tableau,94,995,9.45
+United Kingdom,Data Warehousing,87,995,8.74
+United Kingdom,Apache Spark,74,995,7.44
+United Kingdom,Google Cloud,56,995,5.63
+United Kingdom,Snowflake,56,995,5.63
+United Kingdom,Databricks,55,995,5.53
+United Kingdom,Data Visualization,49,995,4.92
+United Kingdom,Microsoft SQL Server,46,995,4.62
+United Kingdom,Docker,45,995,4.52
+United Kingdom,Scala,42,995,4.22
+United Kingdom,Kubernetes,42,995,4.22
+United Kingdom,Java,42,995,4.22
+United Kingdom,Airflow,36,995,3.62
+United Kingdom,Hadoop,32,995,3.22
+United Kingdom,Oracle,32,995,3.22
+United Kingdom,TensorFlow,31,995,3.12
+United Kingdom,PyTorch,27,995,2.71
+United Kingdom,Kafka,26,995,2.61
+United Kingdom,Git,25,995,2.51
+United Kingdom,PostgreSQL,24,995,2.41
+United Kingdom,Computer Vision,21,995,2.11
+United Kingdom,Deep Learning,20,995,2.01
+United Kingdom,Natural Language Processing,19,995,1.91
+United Kingdom,Scikit-learn,17,995,1.71
+United Kingdom,Pandas,17,995,1.71
+United Kingdom,C#,16,995,1.61
+United Kingdom,JavaScript,15,995,1.51
+United Kingdom,C++,14,995,1.41
+United Kingdom,Generative AI,12,995,1.21
+United Kingdom,Large Language Models,12,995,1.21
+United Kingdom,GitHub,11,995,1.11
+United Kingdom,MySQL,11,995,1.11
+United Kingdom,NumPy,11,995,1.11
+United Kingdom,MongoDB,9,995,0.9
+United Kingdom,Plotly,4,995,0.4
+United Kingdom,Keras,4,995,0.4
+United Kingdom,Matplotlib,2,995,0.2
+United Kingdom,R Programming,2,995,0.2
+United Kingdom,Hugging Face,1,995,0.1
+United States,SQL,4412,10291,42.87
+United States,Python,4087,10291,39.71
+United States,Machine Learning,2789,10291,27.1
+United States,AWS,2417,10291,23.49
+United States,Artificial Intelligence,1833,10291,17.81
+United States,Data Analysis,1809,10291,17.58
+United States,Microsoft Azure,1746,10291,16.97
+United States,Statistics,1670,10291,16.23
+United States,Microsoft Excel,1661,10291,16.14
+United States,Data Warehousing,1593,10291,15.48
+United States,Apache Spark,1542,10291,14.98
+United States,ETL,1500,10291,14.58
+United States,Tableau,1374,10291,13.35
+United States,Java,1308,10291,12.71
+United States,Google Cloud,1225,10291,11.9
+United States,Snowflake,1128,10291,10.96
+United States,Power BI,1126,10291,10.94
+United States,Data Visualization,1023,10291,9.94
+United States,Scala,973,10291,9.45
+United States,Hadoop,858,10291,8.34
+United States,Kafka,793,10291,7.71
+United States,Microsoft SQL Server,773,10291,7.51
+United States,Go,748,10291,7.27
+United States,Oracle,740,10291,7.19
+United States,Databricks,650,10291,6.32
+United States,TensorFlow,644,10291,6.26
+United States,Deep Learning,636,10291,6.18
+United States,MySQL,570,10291,5.54
+United States,PyTorch,529,10291,5.14
+United States,Airflow,482,10291,4.68
+United States,Natural Language Processing,474,10291,4.61
+United States,Kubernetes,471,10291,4.58
+United States,PostgreSQL,442,10291,4.3
+United States,Docker,407,10291,3.95
+United States,Git,352,10291,3.42
+United States,C++,333,10291,3.24
+United States,Large Language Models,329,10291,3.2
+United States,Pandas,287,10291,2.79
+United States,Scikit-learn,269,10291,2.61
+United States,Generative AI,247,10291,2.4
+United States,NumPy,234,10291,2.27
+United States,MongoDB,233,10291,2.26
+United States,C#,197,10291,1.91
+United States,JavaScript,184,10291,1.79
+United States,GitHub,183,10291,1.78
+United States,Computer Vision,180,10291,1.75
+United States,Keras,87,10291,0.85
+United States,Matplotlib,58,10291,0.56
+United States,Seaborn,28,10291,0.27
+United States,Plotly,21,10291,0.2
+United States,R Programming,19,10291,0.18
+United States,Hugging Face,14,10291,0.14

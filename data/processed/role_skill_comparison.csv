@@ -1,0 +1,180 @@
+﻿job_role,skill,job_count,total_role_jobs,demand_percentage
+Data Analyst,SQL,1249,1985,62.92
+Data Analyst,Python,844,1985,42.52
+Data Analyst,Excel,781,1985,39.35
+Data Analyst,Tableau,759,1985,38.24
+Data Analyst,Power BI,698,1985,35.16
+Data Analyst,Data Visualization,586,1985,29.52
+Data Analyst,ETL,271,1985,13.65
+Data Analyst,Machine Learning,214,1985,10.78
+Data Analyst,AWS,125,1985,6.3
+Data Analyst,Artificial Intelligence,124,1985,6.25
+Data Analyst,Microsoft Azure,104,1985,5.24
+Data Analyst,Snowflake,103,1985,5.19
+Data Analyst,Data Warehousing,84,1985,4.23
+Data Analyst,Java,84,1985,4.23
+Data Analyst,Apache Spark,74,1985,3.73
+Data Analyst,Google Cloud,54,1985,2.72
+Data Analyst,Hadoop,43,1985,2.17
+Data Analyst,Pandas,37,1985,1.86
+Data Analyst,JavaScript,31,1985,1.56
+Data Analyst,Scala,31,1985,1.56
+Data Analyst,Databricks,30,1985,1.51
+Data Analyst,Git,26,1985,1.31
+Data Analyst,PostgreSQL,23,1985,1.16
+Data Analyst,MySQL,21,1985,1.06
+Data Analyst,Deep Learning,13,1985,0.65
+Data Analyst,C++,12,1985,0.6
+Data Analyst,Natural Language Processing,12,1985,0.6
+Data Analyst,C#,11,1985,0.55
+Data Analyst,GitHub,11,1985,0.55
+Data Analyst,Computer Vision,9,1985,0.45
+Data Analyst,NumPy,9,1985,0.45
+Data Analyst,Docker,8,1985,0.4
+Data Analyst,R,8,1985,0.4
+Data Analyst,Apache Kafka,7,1985,0.35
+Data Analyst,Ruby,7,1985,0.35
+Data Analyst,scikit-learn,7,1985,0.35
+Data Analyst,Matplotlib,6,1985,0.3
+Data Analyst,PyTorch,6,1985,0.3
+Data Analyst,TensorFlow,6,1985,0.3
+Data Analyst,Generative AI,4,1985,0.2
+Data Analyst,Kubernetes,4,1985,0.2
+Data Analyst,MongoDB,4,1985,0.2
+Data Analyst,Large Language Models,3,1985,0.15
+Data Analyst,Go,2,1985,0.1
+Data Analyst,PHP,2,1985,0.1
+Data Engineer,SQL,1396,1748,79.86
+Data Engineer,Python,1363,1748,77.97
+Data Engineer,AWS,967,1748,55.32
+Data Engineer,Apache Spark,913,1748,52.23
+Data Engineer,Microsoft Azure,838,1748,47.94
+Data Engineer,Snowflake,716,1748,40.96
+Data Engineer,ETL,710,1748,40.62
+Data Engineer,Java,696,1748,39.82
+Data Engineer,Scala,653,1748,37.36
+Data Engineer,Data Warehousing,630,1748,36.04
+Data Engineer,Apache Kafka,626,1748,35.81
+Data Engineer,Google Cloud,596,1748,34.1
+Data Engineer,Hadoop,580,1748,33.18
+Data Engineer,Machine Learning,553,1748,31.64
+Data Engineer,MySQL,399,1748,22.83
+Data Engineer,Databricks,264,1748,15.1
+Data Engineer,Tableau,209,1748,11.96
+Data Engineer,Artificial Intelligence,196,1748,11.21
+Data Engineer,Power BI,196,1748,11.21
+Data Engineer,PostgreSQL,179,1748,10.24
+Data Engineer,Kubernetes,161,1748,9.21
+Data Engineer,Docker,143,1748,8.18
+Data Engineer,Git,126,1748,7.21
+Data Engineer,MongoDB,108,1748,6.18
+Data Engineer,JavaScript,101,1748,5.78
+Data Engineer,Data Visualization,98,1748,5.61
+Data Engineer,C#,90,1748,5.15
+Data Engineer,GitHub,81,1748,4.63
+Data Engineer,Excel,79,1748,4.52
+Data Engineer,Go,60,1748,3.43
+Data Engineer,Pandas,47,1748,2.69
+Data Engineer,C++,40,1748,2.29
+Data Engineer,Ruby,28,1748,1.6
+Data Engineer,NumPy,27,1748,1.54
+Data Engineer,TensorFlow,22,1748,1.26
+Data Engineer,Natural Language Processing,14,1748,0.8
+Data Engineer,PyTorch,13,1748,0.74
+Data Engineer,scikit-learn,10,1748,0.57
+Data Engineer,Deep Learning,8,1748,0.46
+Data Engineer,Generative AI,6,1748,0.34
+Data Engineer,Large Language Models,6,1748,0.34
+Data Engineer,Matplotlib,6,1748,0.34
+Data Engineer,R,2,1748,0.11
+Data Engineer,PHP,1,1748,0.06
+Data Scientist,Python,684,807,84.76
+Data Scientist,Machine Learning,634,807,78.56
+Data Scientist,SQL,471,807,58.36
+Data Scientist,Artificial Intelligence,357,807,44.24
+Data Scientist,AWS,210,807,26.02
+Data Scientist,Natural Language Processing,193,807,23.92
+Data Scientist,Apache Spark,189,807,23.42
+Data Scientist,Data Visualization,186,807,23.05
+Data Scientist,Deep Learning,174,807,21.56
+Data Scientist,Tableau,169,807,20.94
+Data Scientist,TensorFlow,153,807,18.96
+Data Scientist,PyTorch,131,807,16.23
+Data Scientist,Microsoft Azure,129,807,15.99
+Data Scientist,Java,119,807,14.75
+Data Scientist,Hadoop,103,807,12.76
+Data Scientist,Power BI,94,807,11.65
+Data Scientist,Google Cloud,85,807,10.53
+Data Scientist,Scala,84,807,10.41
+Data Scientist,scikit-learn,84,807,10.41
+Data Scientist,Computer Vision,73,807,9.05
+Data Scientist,Pandas,69,807,8.55
+Data Scientist,Generative AI,66,807,8.18
+Data Scientist,C++,65,807,8.05
+Data Scientist,ETL,63,807,7.81
+Data Scientist,NumPy,61,807,7.56
+Data Scientist,Excel,57,807,7.06
+Data Scientist,Large Language Models,57,807,7.06
+Data Scientist,Databricks,56,807,6.94
+Data Scientist,Git,52,807,6.44
+Data Scientist,Docker,40,807,4.96
+Data Scientist,Snowflake,34,807,4.21
+Data Scientist,Matplotlib,32,807,3.97
+Data Scientist,Kubernetes,31,807,3.84
+Data Scientist,GitHub,25,807,3.1
+Data Scientist,JavaScript,23,807,2.85
+Data Scientist,MySQL,22,807,2.73
+Data Scientist,Apache Kafka,21,807,2.6
+Data Scientist,PostgreSQL,14,807,1.73
+Data Scientist,Data Warehousing,13,807,1.61
+Data Scientist,MongoDB,8,807,0.99
+Data Scientist,C#,7,807,0.87
+Data Scientist,R,7,807,0.87
+Data Scientist,Ruby,3,807,0.37
+Data Scientist,Go,1,807,0.12
+Data Scientist,PHP,1,807,0.12
+ML Engineer,Machine Learning,963,973,98.97
+ML Engineer,Artificial Intelligence,745,973,76.57
+ML Engineer,Python,643,973,66.08
+ML Engineer,TensorFlow,478,973,49.13
+ML Engineer,Deep Learning,410,973,42.14
+ML Engineer,PyTorch,394,973,40.49
+ML Engineer,AWS,349,973,35.87
+ML Engineer,Microsoft Azure,286,973,29.39
+ML Engineer,Google Cloud,280,973,28.78
+ML Engineer,Natural Language Processing,254,973,26.1
+ML Engineer,scikit-learn,195,973,20.04
+ML Engineer,Java,187,973,19.22
+ML Engineer,Apache Spark,180,973,18.5
+ML Engineer,Kubernetes,175,973,17.99
+ML Engineer,Databricks,173,973,17.78
+ML Engineer,Docker,165,973,16.96
+ML Engineer,ETL,156,973,16.03
+ML Engineer,Scala,155,973,15.93
+ML Engineer,Generative AI,140,973,14.39
+ML Engineer,Pandas,135,973,13.87
+ML Engineer,NumPy,134,973,13.77
+ML Engineer,SQL,114,973,11.72
+ML Engineer,Computer Vision,105,973,10.79
+ML Engineer,C++,101,973,10.38
+ML Engineer,Large Language Models,86,973,8.84
+ML Engineer,Hadoop,52,973,5.34
+ML Engineer,Git,51,973,5.24
+ML Engineer,Snowflake,48,973,4.93
+ML Engineer,Go,31,973,3.19
+ML Engineer,GitHub,29,973,2.98
+ML Engineer,Excel,24,973,2.47
+ML Engineer,PostgreSQL,23,973,2.36
+ML Engineer,Apache Kafka,20,973,2.06
+ML Engineer,Data Warehousing,16,973,1.64
+ML Engineer,Data Visualization,14,973,1.44
+ML Engineer,JavaScript,14,973,1.44
+ML Engineer,C#,11,973,1.13
+ML Engineer,MySQL,7,973,0.72
+ML Engineer,Ruby,6,973,0.62
+ML Engineer,Tableau,6,973,0.62
+ML Engineer,MongoDB,5,973,0.51
+ML Engineer,Matplotlib,4,973,0.41
+ML Engineer,Power BI,3,973,0.31
+ML Engineer,R,2,973,0.21
+ML Engineer,PHP,1,973,0.1

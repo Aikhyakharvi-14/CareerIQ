@@ -1,0 +1,742 @@
+country,role,skill,job_count,total_jobs,demand_percentage
+Australia,Data Analyst,Power BI,26,59,44.07
+Australia,Data Analyst,SQL,34,59,57.63
+Australia,Data Analyst,R Programming,1,59,1.69
+Australia,Data Analyst,Python,25,59,42.37
+Australia,Data Analyst,AWS,3,59,5.08
+Australia,Data Analyst,Data Visualization,13,59,22.03
+Australia,Data Analyst,Microsoft Excel,22,59,37.29
+Australia,Data Analyst,Data Analysis,28,59,47.46
+Australia,Data Analyst,Machine Learning,12,59,20.34
+Australia,Data Analyst,Tableau,23,59,38.98
+Australia,Data Analyst,Microsoft Azure,4,59,6.78
+Australia,Data Analyst,Google Cloud,3,59,5.08
+Australia,Data Analyst,Statistics,13,59,22.03
+Australia,Data Analyst,Microsoft SQL Server,8,59,13.56
+Australia,Data Analyst,Data Warehousing,12,59,20.34
+Australia,Data Analyst,Oracle,5,59,8.47
+Australia,Data Analyst,Snowflake,1,59,1.69
+Australia,Data Analyst,Apache Spark,2,59,3.39
+Australia,Data Analyst,Databricks,2,59,3.39
+Australia,Data Analyst,C#,1,59,1.69
+Australia,Data Analyst,Java,4,59,6.78
+Australia,Data Analyst,Pandas,2,59,3.39
+Australia,Data Analyst,Artificial Intelligence,4,59,6.78
+Australia,Data Analyst,ETL,6,59,10.17
+Australia,Data Analyst,Go,2,59,3.39
+Australia,Data Analyst,JavaScript,1,59,1.69
+Australia,Data Analyst,Hadoop,2,59,3.39
+Australia,Data Analyst,GitHub,1,59,1.69
+Australia,Data Analyst,Git,1,59,1.69
+Australia,Data Engineer,Microsoft Azure,14,52,26.92
+Australia,Data Engineer,Power BI,11,52,21.15
+Australia,Data Engineer,Statistics,2,52,3.85
+Australia,Data Engineer,Machine Learning,12,52,23.08
+Australia,Data Engineer,Apache Spark,25,52,48.08
+Australia,Data Engineer,Databricks,12,52,23.08
+Australia,Data Engineer,Data Visualization,4,52,7.69
+Australia,Data Engineer,SQL,38,52,73.08
+Australia,Data Engineer,Python,37,52,71.15
+Australia,Data Engineer,PyTorch,2,52,3.85
+Australia,Data Engineer,Tableau,7,52,13.46
+Australia,Data Engineer,TensorFlow,3,52,5.77
+Australia,Data Engineer,Hadoop,14,52,26.92
+Australia,Data Engineer,Snowflake,10,52,19.23
+Australia,Data Engineer,ETL,21,52,40.38
+Australia,Data Engineer,AWS,22,52,42.31
+Australia,Data Engineer,GitHub,3,52,5.77
+Australia,Data Engineer,Data Warehousing,16,52,30.77
+Australia,Data Engineer,Scala,13,52,25.0
+Australia,Data Engineer,Google Cloud,11,52,21.15
+Australia,Data Engineer,Data Analysis,5,52,9.62
+Australia,Data Engineer,Microsoft SQL Server,6,52,11.54
+Australia,Data Engineer,Git,2,52,3.85
+Australia,Data Engineer,Artificial Intelligence,5,52,9.62
+Australia,Data Engineer,JavaScript,4,52,7.69
+Australia,Data Engineer,Go,15,52,28.85
+Australia,Data Engineer,Airflow,8,52,15.38
+Australia,Data Engineer,Pandas,1,52,1.92
+Australia,Data Engineer,Keras,1,52,1.92
+Australia,Data Engineer,R Programming,1,52,1.92
+Australia,Data Engineer,Matplotlib,1,52,1.92
+Australia,Data Engineer,Scikit-learn,1,52,1.92
+Australia,Data Engineer,NumPy,1,52,1.92
+Australia,Data Engineer,Java,15,52,28.85
+Australia,Data Engineer,Oracle,6,52,11.54
+Australia,Data Engineer,Kafka,10,52,19.23
+Australia,Data Engineer,Kubernetes,4,52,7.69
+Australia,Data Engineer,MongoDB,3,52,5.77
+Australia,Data Engineer,MySQL,1,52,1.92
+Australia,Data Engineer,PostgreSQL,1,52,1.92
+Australia,Data Scientist,Power BI,4,12,33.33
+Australia,Data Scientist,Generative AI,1,12,8.33
+Australia,Data Scientist,Data Visualization,4,12,33.33
+Australia,Data Scientist,Python,11,12,91.67
+Australia,Data Scientist,Large Language Models,1,12,8.33
+Australia,Data Scientist,Machine Learning,8,12,66.67
+Australia,Data Scientist,Tableau,6,12,50.0
+Australia,Data Scientist,Artificial Intelligence,4,12,33.33
+Australia,Data Scientist,Docker,1,12,8.33
+Australia,Data Scientist,Deep Learning,4,12,33.33
+Australia,Data Scientist,PyTorch,3,12,25.0
+Australia,Data Scientist,Kubernetes,1,12,8.33
+Australia,Data Scientist,C++,1,12,8.33
+Australia,Data Scientist,Git,2,12,16.67
+Australia,Data Scientist,TensorFlow,3,12,25.0
+Australia,Data Scientist,GitHub,3,12,25.0
+Australia,Data Scientist,Natural Language Processing,3,12,25.0
+Australia,Data Scientist,Apache Spark,4,12,33.33
+Australia,Data Scientist,Statistics,6,12,50.0
+Australia,Data Scientist,SQL,6,12,50.0
+Australia,Data Scientist,AWS,3,12,25.0
+Australia,Data Scientist,Hadoop,2,12,16.67
+Australia,Data Scientist,C#,1,12,8.33
+Australia,Data Scientist,Java,1,12,8.33
+Australia,Data Scientist,Computer Vision,1,12,8.33
+Australia,Data Scientist,Keras,1,12,8.33
+Australia,Data Scientist,Scikit-learn,1,12,8.33
+Australia,Data Scientist,Go,1,12,8.33
+Australia,Data Scientist,Data Analysis,1,12,8.33
+Australia,Data Scientist,Google Cloud,1,12,8.33
+Australia,Data Scientist,Microsoft Azure,1,12,8.33
+Australia,Data Scientist,ETL,1,12,8.33
+Australia,ML Engineer,Natural Language Processing,2,18,11.11
+Australia,ML Engineer,Java,6,18,33.33
+Australia,ML Engineer,Computer Vision,4,18,22.22
+Australia,ML Engineer,Python,15,18,83.33
+Australia,ML Engineer,Deep Learning,4,18,22.22
+Australia,ML Engineer,PyTorch,5,18,27.78
+Australia,ML Engineer,Machine Learning,18,18,100.0
+Australia,ML Engineer,TensorFlow,4,18,22.22
+Australia,ML Engineer,Artificial Intelligence,7,18,38.89
+Australia,ML Engineer,Google Cloud,3,18,16.67
+Australia,ML Engineer,SQL,7,18,38.89
+Australia,ML Engineer,Airflow,2,18,11.11
+Australia,ML Engineer,Statistics,3,18,16.67
+Australia,ML Engineer,Docker,10,18,55.56
+Australia,ML Engineer,Go,3,18,16.67
+Australia,ML Engineer,AWS,3,18,16.67
+Australia,ML Engineer,Data Analysis,1,18,5.56
+Australia,ML Engineer,Git,5,18,27.78
+Australia,ML Engineer,Hadoop,8,18,44.44
+Australia,ML Engineer,Data Warehousing,4,18,22.22
+Australia,ML Engineer,Scala,8,18,44.44
+Australia,ML Engineer,Apache Spark,4,18,22.22
+Australia,ML Engineer,Kubernetes,9,18,50.0
+Australia,ML Engineer,Scikit-learn,3,18,16.67
+Australia,ML Engineer,GitHub,2,18,11.11
+Australia,ML Engineer,Tableau,1,18,5.56
+Australia,ML Engineer,Data Visualization,1,18,5.56
+Australia,ML Engineer,ETL,1,18,5.56
+Australia,ML Engineer,Power BI,1,18,5.56
+Australia,ML Engineer,PostgreSQL,1,18,5.56
+Australia,ML Engineer,Keras,1,18,5.56
+Australia,ML Engineer,Large Language Models,1,18,5.56
+Australia,ML Engineer,Generative AI,1,18,5.56
+Canada,Data Analyst,Power BI,115,141,81.56
+Canada,Data Analyst,Data Visualization,112,141,79.43
+Canada,Data Analyst,SQL,129,141,91.49
+Canada,Data Analyst,Python,124,141,87.94
+Canada,Data Analyst,ETL,100,141,70.92
+Canada,Data Analyst,Data Analysis,126,141,89.36
+Canada,Data Analyst,Tableau,116,141,82.27
+Canada,Data Analyst,Microsoft Excel,23,141,16.31
+Canada,Data Analyst,Java,6,141,4.26
+Canada,Data Analyst,Statistics,18,141,12.77
+Canada,Data Analyst,Microsoft SQL Server,13,141,9.22
+Canada,Data Analyst,Machine Learning,8,141,5.67
+Canada,Data Analyst,Data Warehousing,7,141,4.96
+Canada,Data Analyst,Oracle,4,141,2.84
+Canada,Data Analyst,Artificial Intelligence,4,141,2.84
+Canada,Data Analyst,Microsoft Azure,3,141,2.13
+Canada,Data Analyst,Go,1,141,0.71
+Canada,Data Analyst,Snowflake,2,141,1.42
+Canada,Data Analyst,Pandas,5,141,3.55
+Canada,Data Analyst,NumPy,2,141,1.42
+Canada,Data Analyst,Hadoop,1,141,0.71
+Canada,Data Analyst,Apache Spark,1,141,0.71
+Canada,Data Analyst,AWS,2,141,1.42
+Canada,Data Analyst,JavaScript,2,141,1.42
+Canada,Data Analyst,Docker,1,141,0.71
+Canada,Data Analyst,Git,1,141,0.71
+Canada,Data Analyst,GitHub,1,141,0.71
+Canada,Data Analyst,PostgreSQL,1,141,0.71
+Canada,Data Analyst,MySQL,1,141,0.71
+Canada,Data Engineer,Power BI,8,73,10.96
+Canada,Data Engineer,MongoDB,4,73,5.48
+Canada,Data Engineer,Apache Spark,33,73,45.21
+Canada,Data Engineer,Databricks,17,73,23.29
+Canada,Data Engineer,Microsoft SQL Server,5,73,6.85
+Canada,Data Engineer,SQL,58,73,79.45
+Canada,Data Engineer,Python,61,73,83.56
+Canada,Data Engineer,Deep Learning,2,73,2.74
+Canada,Data Engineer,MySQL,11,73,15.07
+Canada,Data Engineer,AWS,30,73,41.1
+Canada,Data Engineer,Oracle,9,73,12.33
+Canada,Data Engineer,Machine Learning,13,73,17.81
+Canada,Data Engineer,Microsoft Azure,30,73,41.1
+Canada,Data Engineer,Artificial Intelligence,15,73,20.55
+Canada,Data Engineer,Data Warehousing,36,73,49.32
+Canada,Data Engineer,PostgreSQL,12,73,16.44
+Canada,Data Engineer,C#,4,73,5.48
+Canada,Data Engineer,Snowflake,28,73,38.36
+Canada,Data Engineer,ETL,41,73,56.16
+Canada,Data Engineer,Hadoop,20,73,27.4
+Canada,Data Engineer,Google Cloud,9,73,12.33
+Canada,Data Engineer,Java,19,73,26.03
+Canada,Data Engineer,Kafka,17,73,23.29
+Canada,Data Engineer,Scala,18,73,24.66
+Canada,Data Engineer,Airflow,19,73,26.03
+Canada,Data Engineer,Microsoft Excel,4,73,5.48
+Canada,Data Engineer,Go,13,73,17.81
+Canada,Data Engineer,Data Visualization,5,73,6.85
+Canada,Data Engineer,Data Analysis,7,73,9.59
+Canada,Data Engineer,Tableau,4,73,5.48
+Canada,Data Engineer,Git,8,73,10.96
+Canada,Data Engineer,Docker,9,73,12.33
+Canada,Data Engineer,Kubernetes,8,73,10.96
+Canada,Data Engineer,Statistics,5,73,6.85
+Canada,Data Engineer,Generative AI,1,73,1.37
+Canada,Data Engineer,GitHub,4,73,5.48
+Canada,Data Engineer,JavaScript,4,73,5.48
+Canada,Data Engineer,C++,1,73,1.37
+Canada,Data Scientist,Statistics,22,39,56.41
+Canada,Data Scientist,Artificial Intelligence,24,39,61.54
+Canada,Data Scientist,SQL,20,39,51.28
+Canada,Data Scientist,Machine Learning,35,39,89.74
+Canada,Data Scientist,Pandas,4,39,10.26
+Canada,Data Scientist,Python,27,39,69.23
+Canada,Data Scientist,Scikit-learn,6,39,15.38
+Canada,Data Scientist,NumPy,4,39,10.26
+Canada,Data Scientist,TensorFlow,9,39,23.08
+Canada,Data Scientist,Data Visualization,8,39,20.51
+Canada,Data Scientist,Data Analysis,11,39,28.21
+Canada,Data Scientist,Natural Language Processing,10,39,25.64
+Canada,Data Scientist,Apache Spark,11,39,28.21
+Canada,Data Scientist,AWS,10,39,25.64
+Canada,Data Scientist,Large Language Models,10,39,25.64
+Canada,Data Scientist,Hadoop,7,39,17.95
+Canada,Data Scientist,ETL,4,39,10.26
+Canada,Data Scientist,Oracle,3,39,7.69
+Canada,Data Scientist,Generative AI,6,39,15.38
+Canada,Data Scientist,Microsoft Azure,8,39,20.51
+Canada,Data Scientist,Data Warehousing,5,39,12.82
+Canada,Data Scientist,Scala,6,39,15.38
+Canada,Data Scientist,Google Cloud,6,39,15.38
+Canada,Data Scientist,JavaScript,2,39,5.13
+Canada,Data Scientist,Java,5,39,12.82
+Canada,Data Scientist,C++,5,39,12.82
+Canada,Data Scientist,Computer Vision,8,39,20.51
+Canada,Data Scientist,Go,2,39,5.13
+Canada,Data Scientist,Power BI,3,39,7.69
+Canada,Data Scientist,Microsoft Excel,1,39,2.56
+Canada,Data Scientist,Deep Learning,7,39,17.95
+Canada,Data Scientist,PyTorch,7,39,17.95
+Canada,Data Scientist,Kafka,2,39,5.13
+Canada,Data Scientist,Seaborn,1,39,2.56
+Canada,Data Scientist,Plotly,2,39,5.13
+Canada,Data Scientist,Keras,3,39,7.69
+Canada,Data Scientist,Docker,1,39,2.56
+Canada,Data Scientist,Kubernetes,2,39,5.13
+Canada,Data Scientist,MongoDB,1,39,2.56
+Canada,Data Scientist,Tableau,1,39,2.56
+Canada,Data Scientist,Git,3,39,7.69
+Canada,Data Scientist,PostgreSQL,2,39,5.13
+Canada,Data Scientist,Databricks,1,39,2.56
+Canada,Data Scientist,GitHub,2,39,5.13
+Canada,Data Scientist,Microsoft SQL Server,1,39,2.56
+Canada,Data Scientist,MySQL,1,39,2.56
+Canada,Data Scientist,R Programming,1,39,2.56
+Canada,ML Engineer,Natural Language Processing,16,49,32.65
+Canada,ML Engineer,Computer Vision,2,49,4.08
+Canada,ML Engineer,Python,30,49,61.22
+Canada,ML Engineer,Deep Learning,16,49,32.65
+Canada,ML Engineer,PyTorch,21,49,42.86
+Canada,ML Engineer,C++,4,49,8.16
+Canada,ML Engineer,Machine Learning,48,49,97.96
+Canada,ML Engineer,TensorFlow,23,49,46.94
+Canada,ML Engineer,Generative AI,10,49,20.41
+Canada,ML Engineer,AWS,14,49,28.57
+Canada,ML Engineer,Large Language Models,11,49,22.45
+Canada,ML Engineer,Microsoft Azure,8,49,16.33
+Canada,ML Engineer,Artificial Intelligence,39,49,79.59
+Canada,ML Engineer,Hadoop,8,49,16.33
+Canada,ML Engineer,Apache Spark,12,49,24.49
+Canada,ML Engineer,Java,9,49,18.37
+Canada,ML Engineer,Docker,11,49,22.45
+Canada,ML Engineer,Kubernetes,12,49,24.49
+Canada,ML Engineer,Scikit-learn,13,49,26.53
+Canada,ML Engineer,Scala,8,49,16.33
+Canada,ML Engineer,Google Cloud,6,49,12.24
+Canada,ML Engineer,Airflow,6,49,12.24
+Canada,ML Engineer,Statistics,10,49,20.41
+Canada,ML Engineer,Go,5,49,10.2
+Canada,ML Engineer,PostgreSQL,2,49,4.08
+Canada,ML Engineer,Kafka,2,49,4.08
+Canada,ML Engineer,Microsoft Excel,2,49,4.08
+Canada,ML Engineer,SQL,9,49,18.37
+Canada,ML Engineer,Data Warehousing,2,49,4.08
+Canada,ML Engineer,Data Analysis,9,49,18.37
+Canada,ML Engineer,Databricks,1,49,2.04
+Canada,ML Engineer,ETL,1,49,2.04
+Canada,ML Engineer,Git,1,49,2.04
+Canada,ML Engineer,Pandas,6,49,12.24
+Canada,ML Engineer,NumPy,5,49,10.2
+Canada,ML Engineer,Keras,2,49,4.08
+Canada,ML Engineer,MongoDB,1,49,2.04
+Canada,ML Engineer,MySQL,1,49,2.04
+Canada,ML Engineer,GitHub,1,49,2.04
+Canada,ML Engineer,Seaborn,1,49,2.04
+India,Data Analyst,ETL,3,38,7.89
+India,Data Analyst,Data Analysis,22,38,57.89
+India,Data Analyst,SQL,20,38,52.63
+India,Data Analyst,Tableau,1,38,2.63
+India,Data Analyst,Microsoft Excel,16,38,42.11
+India,Data Analyst,Data Visualization,1,38,2.63
+India,Data Analyst,Statistics,10,38,26.32
+India,Data Analyst,Data Warehousing,5,38,13.16
+India,Data Analyst,Hadoop,2,38,5.26
+India,Data Analyst,Java,2,38,5.26
+India,Data Analyst,Python,3,38,7.89
+India,Data Analyst,Machine Learning,6,38,15.79
+India,Data Analyst,MySQL,2,38,5.26
+India,Data Analyst,Oracle,4,38,10.53
+India,Data Analyst,Microsoft SQL Server,1,38,2.63
+India,Data Analyst,C#,1,38,2.63
+India,Data Analyst,JavaScript,1,38,2.63
+India,Data Analyst,Apache Spark,1,38,2.63
+India,Data Analyst,Artificial Intelligence,1,38,2.63
+India,Data Analyst,Go,1,38,2.63
+India,Data Engineer,Data Analysis,3,14,21.43
+India,Data Engineer,SQL,6,14,42.86
+India,Data Engineer,Hadoop,5,14,35.71
+India,Data Engineer,Statistics,1,14,7.14
+India,Data Engineer,Oracle,2,14,14.29
+India,Data Engineer,AWS,3,14,21.43
+India,Data Engineer,Tableau,2,14,14.29
+India,Data Engineer,Data Warehousing,2,14,14.29
+India,Data Engineer,Java,6,14,42.86
+India,Data Engineer,Apache Spark,3,14,21.43
+India,Data Engineer,Scala,3,14,21.43
+India,Data Engineer,Python,5,14,35.71
+India,Data Engineer,Machine Learning,2,14,14.29
+India,Data Engineer,Git,1,14,7.14
+India,Data Engineer,Microsoft SQL Server,2,14,14.29
+India,Data Engineer,MySQL,2,14,14.29
+India,Data Engineer,ETL,3,14,21.43
+India,Data Engineer,JavaScript,1,14,7.14
+India,Data Engineer,Kafka,1,14,7.14
+India,Data Engineer,PostgreSQL,1,14,7.14
+India,Data Engineer,Go,1,14,7.14
+India,Data Scientist,Data Analysis,4,40,10.0
+India,Data Scientist,R Programming,3,40,7.5
+India,Data Scientist,Statistics,20,40,50.0
+India,Data Scientist,Machine Learning,23,40,57.5
+India,Data Scientist,Python,21,40,52.5
+India,Data Scientist,C++,6,40,15.0
+India,Data Scientist,Hadoop,17,40,42.5
+India,Data Scientist,Apache Spark,5,40,12.5
+India,Data Scientist,Java,10,40,25.0
+India,Data Scientist,Microsoft Excel,3,40,7.5
+India,Data Scientist,Natural Language Processing,8,40,20.0
+India,Data Scientist,JavaScript,2,40,5.0
+India,Data Scientist,SQL,14,40,35.0
+India,Data Scientist,ETL,2,40,5.0
+India,Data Scientist,MongoDB,4,40,10.0
+India,Data Scientist,Microsoft SQL Server,1,40,2.5
+India,Data Scientist,MySQL,3,40,7.5
+India,Data Scientist,Data Warehousing,1,40,2.5
+India,Data Scientist,Artificial Intelligence,4,40,10.0
+India,Data Scientist,Oracle,3,40,7.5
+India,Data Scientist,Tableau,2,40,5.0
+India,Data Scientist,Scikit-learn,1,40,2.5
+India,Data Scientist,NumPy,1,40,2.5
+India,Data Scientist,C#,1,40,2.5
+India,Data Scientist,Go,1,40,2.5
+India,Data Scientist,Data Visualization,5,40,12.5
+India,Data Scientist,PostgreSQL,1,40,2.5
+India,Data Scientist,Scala,5,40,12.5
+India,Data Scientist,Deep Learning,1,40,2.5
+India,ML Engineer,Natural Language Processing,5,19,26.32
+India,ML Engineer,Java,8,19,42.11
+India,ML Engineer,Go,3,19,15.79
+India,ML Engineer,Machine Learning,17,19,89.47
+India,ML Engineer,Artificial Intelligence,4,19,21.05
+India,ML Engineer,Keras,1,19,5.26
+India,ML Engineer,Python,8,19,42.11
+India,ML Engineer,Deep Learning,4,19,21.05
+India,ML Engineer,AWS,2,19,10.53
+India,ML Engineer,Scikit-learn,1,19,5.26
+India,ML Engineer,C++,7,19,36.84
+India,ML Engineer,TensorFlow,1,19,5.26
+India,ML Engineer,Data Analysis,2,19,10.53
+India,ML Engineer,Statistics,4,19,21.05
+India,ML Engineer,Hadoop,3,19,15.79
+India,ML Engineer,Apache Spark,2,19,10.53
+India,ML Engineer,Computer Vision,3,19,15.79
+India,ML Engineer,Scala,1,19,5.26
+India,ML Engineer,SQL,1,19,5.26
+India,ML Engineer,MySQL,1,19,5.26
+United Kingdom,Data Analyst,Tableau,46,168,27.38
+United Kingdom,Data Analyst,Microsoft Excel,60,168,35.71
+United Kingdom,Data Analyst,SQL,117,168,69.64
+United Kingdom,Data Analyst,Statistics,32,168,19.05
+United Kingdom,Data Analyst,Artificial Intelligence,15,168,8.93
+United Kingdom,Data Analyst,Go,20,168,11.9
+United Kingdom,Data Analyst,AWS,5,168,2.98
+United Kingdom,Data Analyst,Data Analysis,63,168,37.5
+United Kingdom,Data Analyst,Power BI,74,168,44.05
+United Kingdom,Data Analyst,Snowflake,17,168,10.12
+United Kingdom,Data Analyst,Python,73,168,43.45
+United Kingdom,Data Analyst,ETL,23,168,13.69
+United Kingdom,Data Analyst,Machine Learning,18,168,10.71
+United Kingdom,Data Analyst,Data Visualization,31,168,18.45
+United Kingdom,Data Analyst,Oracle,7,168,4.17
+United Kingdom,Data Analyst,Data Warehousing,16,168,9.52
+United Kingdom,Data Analyst,Microsoft SQL Server,14,168,8.33
+United Kingdom,Data Analyst,Microsoft Azure,25,168,14.88
+United Kingdom,Data Analyst,Java,6,168,3.57
+United Kingdom,Data Analyst,Pandas,5,168,2.98
+United Kingdom,Data Analyst,JavaScript,3,168,1.79
+United Kingdom,Data Analyst,Git,4,168,2.38
+United Kingdom,Data Analyst,Google Cloud,2,168,1.19
+United Kingdom,Data Analyst,Hadoop,2,168,1.19
+United Kingdom,Data Analyst,Apache Spark,3,168,1.79
+United Kingdom,Data Analyst,PostgreSQL,3,168,1.79
+United Kingdom,Data Analyst,Docker,1,168,0.6
+United Kingdom,Data Analyst,Plotly,1,168,0.6
+United Kingdom,Data Analyst,MySQL,2,168,1.19
+United Kingdom,Data Analyst,Databricks,3,168,1.79
+United Kingdom,Data Analyst,C#,1,168,0.6
+United Kingdom,Data Analyst,Airflow,1,168,0.6
+United Kingdom,Data Analyst,Scala,1,168,0.6
+United Kingdom,Data Analyst,C++,2,168,1.19
+United Kingdom,Data Analyst,Natural Language Processing,1,168,0.6
+United Kingdom,Data Analyst,Computer Vision,1,168,0.6
+United Kingdom,Data Engineer,ETL,57,122,46.72
+United Kingdom,Data Engineer,Data Warehousing,41,122,33.61
+United Kingdom,Data Engineer,Hadoop,16,122,13.11
+United Kingdom,Data Engineer,Apache Spark,43,122,35.25
+United Kingdom,Data Engineer,Databricks,20,122,16.39
+United Kingdom,Data Engineer,Airflow,11,122,9.02
+United Kingdom,Data Engineer,Scala,31,122,25.41
+United Kingdom,Data Engineer,SQL,64,122,52.46
+United Kingdom,Data Engineer,Python,78,122,63.93
+United Kingdom,Data Engineer,AWS,34,122,27.87
+United Kingdom,Data Engineer,Kafka,19,122,15.57
+United Kingdom,Data Engineer,Microsoft Azure,61,122,50.0
+United Kingdom,Data Engineer,PostgreSQL,4,122,3.28
+United Kingdom,Data Engineer,Natural Language Processing,3,122,2.46
+United Kingdom,Data Engineer,JavaScript,5,122,4.1
+United Kingdom,Data Engineer,Java,19,122,15.57
+United Kingdom,Data Engineer,Go,27,122,22.13
+United Kingdom,Data Engineer,Machine Learning,19,122,15.57
+United Kingdom,Data Engineer,Tableau,7,122,5.74
+United Kingdom,Data Engineer,Google Cloud,14,122,11.48
+United Kingdom,Data Engineer,GitHub,4,122,3.28
+United Kingdom,Data Engineer,Git,6,122,4.92
+United Kingdom,Data Engineer,MongoDB,5,122,4.1
+United Kingdom,Data Engineer,Data Analysis,13,122,10.66
+United Kingdom,Data Engineer,Snowflake,12,122,9.84
+United Kingdom,Data Engineer,Power BI,22,122,18.03
+United Kingdom,Data Engineer,C#,11,122,9.02
+United Kingdom,Data Engineer,Artificial Intelligence,11,122,9.02
+United Kingdom,Data Engineer,Statistics,4,122,3.28
+United Kingdom,Data Engineer,Microsoft SQL Server,12,122,9.84
+United Kingdom,Data Engineer,MySQL,2,122,1.64
+United Kingdom,Data Engineer,Microsoft Excel,5,122,4.1
+United Kingdom,Data Engineer,Docker,6,122,4.92
+United Kingdom,Data Engineer,NumPy,3,122,2.46
+United Kingdom,Data Engineer,Kubernetes,6,122,4.92
+United Kingdom,Data Engineer,Pandas,5,122,4.1
+United Kingdom,Data Engineer,Oracle,2,122,1.64
+United Kingdom,Data Engineer,C++,2,122,1.64
+United Kingdom,Data Engineer,Data Visualization,2,122,1.64
+United Kingdom,Data Scientist,Statistics,23,61,37.7
+United Kingdom,Data Scientist,Python,51,61,83.61
+United Kingdom,Data Scientist,Data Analysis,13,61,21.31
+United Kingdom,Data Scientist,Machine Learning,44,61,72.13
+United Kingdom,Data Scientist,Generative AI,6,61,9.84
+United Kingdom,Data Scientist,Deep Learning,6,61,9.84
+United Kingdom,Data Scientist,PyTorch,8,61,13.11
+United Kingdom,Data Scientist,Matplotlib,2,61,3.28
+United Kingdom,Data Scientist,Plotly,2,61,3.28
+United Kingdom,Data Scientist,TensorFlow,11,61,18.03
+United Kingdom,Data Scientist,Artificial Intelligence,21,61,34.43
+United Kingdom,Data Scientist,SQL,21,61,34.43
+United Kingdom,Data Scientist,Power BI,7,61,11.48
+United Kingdom,Data Scientist,Microsoft Excel,2,61,3.28
+United Kingdom,Data Scientist,Tableau,6,61,9.84
+United Kingdom,Data Scientist,Natural Language Processing,9,61,14.75
+United Kingdom,Data Scientist,AWS,14,61,22.95
+United Kingdom,Data Scientist,JavaScript,3,61,4.92
+United Kingdom,Data Scientist,Docker,5,61,8.2
+United Kingdom,Data Scientist,Go,3,61,4.92
+United Kingdom,Data Scientist,C++,2,61,3.28
+United Kingdom,Data Scientist,Git,5,61,8.2
+United Kingdom,Data Scientist,Google Cloud,3,61,4.92
+United Kingdom,Data Scientist,Databricks,7,61,11.48
+United Kingdom,Data Scientist,Computer Vision,2,61,3.28
+United Kingdom,Data Scientist,Scikit-learn,6,61,9.84
+United Kingdom,Data Scientist,Microsoft Azure,10,61,16.39
+United Kingdom,Data Scientist,Data Visualization,3,61,4.92
+United Kingdom,Data Scientist,Java,2,61,3.28
+United Kingdom,Data Scientist,C#,1,61,1.64
+United Kingdom,Data Scientist,Pandas,5,61,8.2
+United Kingdom,Data Scientist,Microsoft SQL Server,2,61,3.28
+United Kingdom,Data Scientist,Kubernetes,4,61,6.56
+United Kingdom,Data Scientist,NumPy,5,61,8.2
+United Kingdom,Data Scientist,GitHub,3,61,4.92
+United Kingdom,Data Scientist,Keras,2,61,3.28
+United Kingdom,Data Scientist,Hugging Face,1,61,1.64
+United Kingdom,Data Scientist,Large Language Models,4,61,6.56
+United Kingdom,Data Scientist,Hadoop,2,61,3.28
+United Kingdom,Data Scientist,Apache Spark,6,61,9.84
+United Kingdom,Data Scientist,Data Warehousing,1,61,1.64
+United Kingdom,Data Scientist,Airflow,2,61,3.28
+United Kingdom,Data Scientist,ETL,3,61,4.92
+United Kingdom,Data Scientist,Oracle,4,61,6.56
+United Kingdom,Data Scientist,Scala,1,61,1.64
+United Kingdom,ML Engineer,Artificial Intelligence,19,51,37.25
+United Kingdom,ML Engineer,Machine Learning,45,51,88.24
+United Kingdom,ML Engineer,Generative AI,2,51,3.92
+United Kingdom,ML Engineer,Computer Vision,17,51,33.33
+United Kingdom,ML Engineer,Deep Learning,11,51,21.57
+United Kingdom,ML Engineer,PyTorch,15,51,29.41
+United Kingdom,ML Engineer,TensorFlow,13,51,25.49
+United Kingdom,ML Engineer,Microsoft Azure,8,51,15.69
+United Kingdom,ML Engineer,SQL,9,51,17.65
+United Kingdom,ML Engineer,Databricks,6,51,11.76
+United Kingdom,ML Engineer,Python,41,51,80.39
+United Kingdom,ML Engineer,Docker,23,51,45.1
+United Kingdom,ML Engineer,Go,17,51,33.33
+United Kingdom,ML Engineer,Large Language Models,6,51,11.76
+United Kingdom,ML Engineer,Google Cloud,16,51,31.37
+United Kingdom,ML Engineer,Airflow,16,51,31.37
+United Kingdom,ML Engineer,AWS,21,51,41.18
+United Kingdom,ML Engineer,Kubernetes,21,51,41.18
+United Kingdom,ML Engineer,PostgreSQL,14,51,27.45
+United Kingdom,ML Engineer,Statistics,9,51,17.65
+United Kingdom,ML Engineer,Hadoop,6,51,11.76
+United Kingdom,ML Engineer,Apache Spark,7,51,13.73
+United Kingdom,ML Engineer,Java,5,51,9.8
+United Kingdom,ML Engineer,Scikit-learn,9,51,17.65
+United Kingdom,ML Engineer,Scala,5,51,9.8
+United Kingdom,ML Engineer,Natural Language Processing,4,51,7.84
+United Kingdom,ML Engineer,Data Analysis,3,51,5.88
+United Kingdom,ML Engineer,Data Warehousing,1,51,1.96
+United Kingdom,ML Engineer,Keras,2,51,3.92
+United Kingdom,ML Engineer,Data Visualization,1,51,1.96
+United Kingdom,ML Engineer,NumPy,3,51,5.88
+United Kingdom,ML Engineer,GitHub,1,51,1.96
+United Kingdom,ML Engineer,C++,2,51,3.92
+United Kingdom,ML Engineer,Git,2,51,3.92
+United Kingdom,ML Engineer,Snowflake,1,51,1.96
+United Kingdom,ML Engineer,Pandas,2,51,3.92
+United Kingdom,ML Engineer,Microsoft Excel,1,51,1.96
+United States,Data Analyst,Power BI,476,1606,29.64
+United States,Data Analyst,Statistics,510,1606,31.76
+United States,Data Analyst,SQL,963,1606,59.96
+United States,Data Analyst,Microsoft Excel,671,1606,41.78
+United States,Data Analyst,Tableau,569,1606,35.43
+United States,Data Analyst,Data Analysis,802,1606,49.94
+United States,Data Analyst,Python,618,1606,38.48
+United States,Data Analyst,Data Warehousing,189,1606,11.77
+United States,Data Analyst,Data Visualization,427,1606,26.59
+United States,Data Analyst,Machine Learning,174,1606,10.83
+United States,Data Analyst,Oracle,112,1606,6.97
+United States,Data Analyst,Java,68,1606,4.23
+United States,Data Analyst,Artificial Intelligence,101,1606,6.29
+United States,Data Analyst,Go,90,1606,5.6
+United States,Data Analyst,Microsoft SQL Server,145,1606,9.03
+United States,Data Analyst,ETL,139,1606,8.66
+United States,Data Analyst,Hadoop,37,1606,2.3
+United States,Data Analyst,Apache Spark,68,1606,4.23
+United States,Data Analyst,Snowflake,82,1606,5.11
+United States,Data Analyst,Scala,30,1606,1.87
+United States,Data Analyst,Databricks,25,1606,1.56
+United States,Data Analyst,Google Cloud,49,1606,3.05
+United States,Data Analyst,AWS,115,1606,7.16
+United States,Data Analyst,Airflow,8,1606,0.5
+United States,Data Analyst,MySQL,18,1606,1.12
+United States,Data Analyst,PostgreSQL,19,1606,1.18
+United States,Data Analyst,Kafka,7,1606,0.44
+United States,Data Analyst,Microsoft Azure,70,1606,4.36
+United States,Data Analyst,Matplotlib,6,1606,0.37
+United States,Data Analyst,Pandas,25,1606,1.56
+United States,Data Analyst,NumPy,7,1606,0.44
+United States,Data Analyst,C++,10,1606,0.62
+United States,Data Analyst,MongoDB,4,1606,0.25
+United States,Data Analyst,PyTorch,6,1606,0.37
+United States,Data Analyst,JavaScript,25,1606,1.56
+United States,Data Analyst,R Programming,7,1606,0.44
+United States,Data Analyst,Git,20,1606,1.25
+United States,Data Analyst,Natural Language Processing,11,1606,0.68
+United States,Data Analyst,GitHub,9,1606,0.56
+United States,Data Analyst,Deep Learning,13,1606,0.81
+United States,Data Analyst,Computer Vision,8,1606,0.5
+United States,Data Analyst,Large Language Models,3,1606,0.19
+United States,Data Analyst,Generative AI,4,1606,0.25
+United States,Data Analyst,C#,9,1606,0.56
+United States,Data Analyst,Docker,6,1606,0.37
+United States,Data Analyst,Scikit-learn,7,1606,0.44
+United States,Data Analyst,TensorFlow,6,1606,0.37
+United States,Data Analyst,Kubernetes,4,1606,0.25
+United States,Data Analyst,Seaborn,3,1606,0.19
+United States,Data Analyst,Plotly,4,1606,0.25
+United States,Data Analyst,Keras,1,1606,0.06
+United States,Data Engineer,Hadoop,530,1498,35.38
+United States,Data Engineer,Google Cloud,562,1498,37.52
+United States,Data Engineer,Apache Spark,812,1498,54.21
+United States,Data Engineer,Snowflake,664,1498,44.33
+United States,Data Engineer,Java,643,1498,42.92
+United States,Data Engineer,SQL,1233,1498,82.31
+United States,Data Engineer,Python,1185,1498,79.11
+United States,Data Engineer,MySQL,384,1498,25.63
+United States,Data Engineer,AWS,881,1498,58.81
+United States,Data Engineer,Kafka,580,1498,38.72
+United States,Data Engineer,Machine Learning,508,1498,33.91
+United States,Data Engineer,Microsoft Azure,730,1498,48.73
+United States,Data Engineer,Data Warehousing,743,1498,49.6
+United States,Data Engineer,Scala,591,1498,39.45
+United States,Data Engineer,Statistics,88,1498,5.87
+United States,Data Engineer,ETL,589,1498,39.32
+United States,Data Engineer,Microsoft Excel,70,1498,4.67
+United States,Data Engineer,Oracle,88,1498,5.87
+United States,Data Engineer,Data Analysis,131,1498,8.74
+United States,Data Engineer,Tableau,190,1498,12.68
+United States,Data Engineer,Artificial Intelligence,164,1498,10.95
+United States,Data Engineer,Airflow,342,1498,22.83
+United States,Data Engineer,Pandas,41,1498,2.74
+United States,Data Engineer,Docker,128,1498,8.54
+United States,Data Engineer,Kubernetes,142,1498,9.48
+United States,Data Engineer,NumPy,23,1498,1.54
+United States,Data Engineer,Databricks,215,1498,14.35
+United States,Data Engineer,Microsoft SQL Server,166,1498,11.08
+United States,Data Engineer,PostgreSQL,161,1498,10.75
+United States,Data Engineer,GitHub,70,1498,4.67
+United States,Data Engineer,C++,37,1498,2.47
+United States,Data Engineer,Go,121,1498,8.08
+United States,Data Engineer,Git,109,1498,7.28
+United States,Data Engineer,Power BI,153,1498,10.21
+United States,Data Engineer,Data Visualization,87,1498,5.81
+United States,Data Engineer,MongoDB,96,1498,6.41
+United States,Data Engineer,C#,75,1498,5.01
+United States,Data Engineer,PyTorch,11,1498,0.73
+United States,Data Engineer,Hugging Face,1,1498,0.07
+United States,Data Engineer,TensorFlow,17,1498,1.13
+United States,Data Engineer,Matplotlib,5,1498,0.33
+United States,Data Engineer,Plotly,2,1498,0.13
+United States,Data Engineer,Deep Learning,6,1498,0.4
+United States,Data Engineer,Large Language Models,8,1498,0.53
+United States,Data Engineer,Seaborn,2,1498,0.13
+United States,Data Engineer,JavaScript,26,1498,1.74
+United States,Data Engineer,Keras,3,1498,0.2
+United States,Data Engineer,Scikit-learn,9,1498,0.6
+United States,Data Engineer,Natural Language Processing,11,1498,0.73
+United States,Data Engineer,Generative AI,6,1498,0.4
+United States,Data Engineer,R Programming,1,1498,0.07
+United States,Data Scientist,PyTorch,112,694,16.14
+United States,Data Scientist,Artificial Intelligence,308,694,44.38
+United States,Data Scientist,Python,594,694,85.59
+United States,Data Scientist,Machine Learning,546,694,78.67
+United States,Data Scientist,Statistics,455,694,65.56
+United States,Data Scientist,Large Language Models,54,694,7.78
+United States,Data Scientist,Data Visualization,171,694,24.64
+United States,Data Scientist,SQL,424,694,61.1
+United States,Data Scientist,Tableau,156,694,22.48
+United States,Data Scientist,Git,42,694,6.05
+United States,Data Scientist,C++,56,694,8.07
+United States,Data Scientist,TensorFlow,128,694,18.44
+United States,Data Scientist,Natural Language Processing,171,694,24.64
+United States,Data Scientist,Java,111,694,15.99
+United States,Data Scientist,Pandas,60,694,8.65
+United States,Data Scientist,Scikit-learn,69,694,9.94
+United States,Data Scientist,Google Cloud,75,694,10.81
+United States,Data Scientist,Apache Spark,168,694,24.21
+United States,Data Scientist,Computer Vision,61,694,8.79
+United States,Data Scientist,Deep Learning,156,694,22.48
+United States,Data Scientist,AWS,183,694,26.37
+United States,Data Scientist,Generative AI,55,694,7.93
+United States,Data Scientist,Microsoft Azure,110,694,15.85
+United States,Data Scientist,Scala,77,694,11.1
+United States,Data Scientist,Power BI,80,694,11.53
+United States,Data Scientist,Hadoop,92,694,13.26
+United States,Data Scientist,Kafka,19,694,2.74
+United States,Data Scientist,Data Analysis,221,694,31.84
+United States,Data Scientist,Oracle,19,694,2.74
+United States,Data Scientist,Databricks,48,694,6.92
+United States,Data Scientist,Snowflake,34,694,4.9
+United States,Data Scientist,ETL,55,694,7.93
+United States,Data Scientist,Data Warehousing,27,694,3.89
+United States,Data Scientist,Microsoft Excel,54,694,7.78
+United States,Data Scientist,GitHub,17,694,2.45
+United States,Data Scientist,R Programming,6,694,0.86
+United States,Data Scientist,C#,5,694,0.72
+United States,Data Scientist,Keras,35,694,5.04
+United States,Data Scientist,Go,56,694,8.07
+United States,Data Scientist,MongoDB,7,694,1.01
+United States,Data Scientist,Docker,33,694,4.76
+United States,Data Scientist,Kubernetes,24,694,3.46
+United States,Data Scientist,PostgreSQL,12,694,1.73
+United States,Data Scientist,Plotly,11,694,1.59
+United States,Data Scientist,Microsoft SQL Server,15,694,2.16
+United States,Data Scientist,MySQL,21,694,3.03
+United States,Data Scientist,Matplotlib,30,694,4.32
+United States,Data Scientist,Seaborn,19,694,2.74
+United States,Data Scientist,NumPy,52,694,7.49
+United States,Data Scientist,JavaScript,16,694,2.31
+United States,Data Scientist,Airflow,14,694,2.02
+United States,Data Scientist,Hugging Face,7,694,1.01
+United States,ML Engineer,Google Cloud,248,694,35.73
+United States,ML Engineer,Apache Spark,149,694,21.47
+United States,ML Engineer,Java,164,694,23.63
+United States,ML Engineer,Python,537,694,77.38
+United States,ML Engineer,PyTorch,345,694,49.71
+United States,ML Engineer,AWS,305,694,43.95
+United States,ML Engineer,Scikit-learn,158,694,22.77
+United States,ML Engineer,Machine Learning,693,694,99.86
+United States,ML Engineer,Microsoft Azure,253,694,36.46
+United States,ML Engineer,TensorFlow,431,694,62.1
+United States,ML Engineer,Artificial Intelligence,524,694,75.5
+United States,ML Engineer,Scala,131,694,18.88
+United States,ML Engineer,Generative AI,127,694,18.3
+United States,ML Engineer,C++,95,694,13.69
+United States,ML Engineer,Computer Vision,80,694,11.53
+United States,ML Engineer,Deep Learning,238,694,34.29
+United States,ML Engineer,Git,32,694,4.61
+United States,ML Engineer,Databricks,157,694,22.62
+United States,ML Engineer,Snowflake,47,694,6.77
+United States,ML Engineer,Data Warehousing,47,694,6.77
+United States,ML Engineer,Natural Language Processing,93,694,13.4
+United States,ML Engineer,Hadoop,29,694,4.18
+United States,ML Engineer,Statistics,99,694,14.27
+United States,ML Engineer,Data Visualization,12,694,1.73
+United States,ML Engineer,Data Analysis,38,694,5.48
+United States,ML Engineer,Pandas,125,694,18.01
+United States,ML Engineer,NumPy,124,694,17.87
+United States,ML Engineer,SQL,83,694,11.96
+United States,ML Engineer,Docker,115,694,16.57
+United States,ML Engineer,Large Language Models,82,694,11.82
+United States,ML Engineer,C#,11,694,1.59
+United States,ML Engineer,Kubernetes,117,694,16.86
+United States,ML Engineer,Matplotlib,4,694,0.58
+United States,ML Engineer,Microsoft Excel,19,694,2.74
+United States,ML Engineer,Airflow,25,694,3.6
+United States,ML Engineer,Go,41,694,5.91
+United States,ML Engineer,JavaScript,12,694,1.73
+United States,ML Engineer,Keras,33,694,4.76
+United States,ML Engineer,Oracle,6,694,0.86
+United States,ML Engineer,MySQL,6,694,0.86
+United States,ML Engineer,Tableau,5,694,0.72
+United States,ML Engineer,GitHub,24,694,3.46
+United States,ML Engineer,PostgreSQL,6,694,0.86
+United States,ML Engineer,Microsoft SQL Server,5,694,0.72
+United States,ML Engineer,ETL,16,694,2.31
+United States,ML Engineer,Hugging Face,5,694,0.72
+United States,ML Engineer,R Programming,2,694,0.29
+United States,ML Engineer,Power BI,2,694,0.29
+United States,ML Engineer,Kafka,18,694,2.59
+United States,ML Engineer,Seaborn,2,694,0.29
+United States,ML Engineer,MongoDB,4,694,0.58
+United States,ML Engineer,Plotly,1,694,0.14
