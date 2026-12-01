@@ -98,29 +98,6 @@ The combined dataset contains approximately **12,596 job postings**.
 
 **Dataset limitation:** The Naukri dataset contains historical job postings from 2015–2017. It is used for historical analysis and should not be interpreted as representing current Indian job market demand.
 
----
-
-## 🖥️ Project Screenshots
-
-Screenshots will be added here to demonstrate the application's interface and functionality.
-
-### Main Dashboard
-<!-- Add your main dashboard screenshot here -->
-![CareerIQ Main Dashboard]("C:\Users\ACER\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 162406.png")
-
-### Skill Demand Analysis
-<!-- Add your skill demand screenshot here -->
-![Skill Demand Analysis](screenshots/skill_demand.png)
-
-### Resume Analyzer
-<!-- Add your resume analyzer screenshot here -->
-![Resume Analyzer](screenshots/resume_analyzer.png)
-
-### AI Job Market Assistant
-<!-- Add your AI assistant screenshot here -->
-![AI Job Market Assistant](screenshots/ai_assistant.png)
-
----
 
 ## 📁 Project Structure
 
