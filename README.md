@@ -106,7 +106,7 @@ Screenshots will be added here to demonstrate the application's interface and fu
 
 ### Main Dashboard
 <!-- Add your main dashboard screenshot here -->
-![CareerIQ Main Dashboard](screenshots/main_dashboard.png)
+![CareerIQ Main Dashboard]("C:\Users\ACER\OneDrive\Pictures\Screenshots\Screenshot 2026-12-01 162406.png")
 
 ### Skill Demand Analysis
 <!-- Add your skill demand screenshot here -->
